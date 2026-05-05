@@ -1,9 +1,6 @@
 CREATE DATABASE IF NOT EXISTS plantilla_parcial_web;
 USE plantilla_parcial_web;
 
--- Las tablas se generan automaticamente con JPA usando spring.jpa.hibernate.ddl-auto=update.
--- Este archivo es una guia de referencia para la base de datos del parcial.
--- Las contrasenas de los usuarios se crean cifradas con BCrypt desde DataInitializer.
 
 -- Roles de referencia:
 -- ROLE_ADMINISTRADOR
