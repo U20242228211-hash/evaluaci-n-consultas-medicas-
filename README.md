@@ -1,0 +1,6 @@
+-- Usuarios:
+-- admin / admin123 / ROLE_ADMINISTRADOR
+-- medico1 / medico123 / ROLE_MEDICO
+-- medico2 / medico123 / ROLE_MEDICO
+-- paciente1 / paciente123 / ROLE_PACIENTE
+-- paciente2 / paciente123 / ROLE_PACIENTE
